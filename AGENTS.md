@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - dir(1)-compatible directory listing (ls -C -b variant)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dir-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
