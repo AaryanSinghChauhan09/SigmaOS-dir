@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dir-maintenance
-description: Maintain SigmaOS-dir (system): dir(1)-compatible directory listing (ls -C -b variant)
+description: "Maintain SigmaOS-dir (system): dir(1)-compatible directory listing (ls -C -b variant)"
 ---
 
 # SigmaOS-dir Maintenance & Parity Skill
